@@ -1,3 +1,5 @@
+
+
 # Dvorak-QWERTY
 
 > **⚠️ This project is archived and kept for historical purposes only.**
@@ -48,7 +50,7 @@ A custom Windows keyboard layout (DLL) that behaves as standard US Dvorak but **
 - Created by [Jeffrey Min](http://www.jeffmin.com/dverty/)
 - Built with [Keyboard Layout Manager](http://www.klm32.com/)
 - Supports 32-bit (`kbdverty.dll`) and 64-bit (`kbdverty64.dll`)
-- Tested on Windows XP, Vista, and Vista x64
+- Tested on Windows XP only
 
 #### Installation (Dverty)
 
